@@ -1,67 +1,40 @@
 # Kowsalya Saravanan
 
-Senior Software Engineer - AI, ML and Backend Development
+**AI/ML Engineer · Generative AI · Python Backend**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Demo-00bcd4?style=for-the-badge)](https://kowsalya-saravanan.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kowsalya%20Saravanan-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/kowsalya-saravanan-709a45258)
-[![Email](https://img.shields.io/badge/Email-kowsi143rc%40gmail.com-ea4335?style=for-the-badge)](mailto:kowsi143rc@gmail.com)
+Chennai, India · Open to full-time AI/ML, GenAI and Python backend roles
 
-I am an AI, ML, GenAI, MLOps, and backend engineer based in Chennai, India, open to remote roles, relocation, and international opportunities. I have 2+ years of hands-on experience building scalable microservices, REST APIs, LLM orchestration workflows, computer-vision systems, and production-grade backend services.
+[LinkedIn](https://www.linkedin.com/in/kowsalya-saravanan-709a45258) · [Portfolio](https://kowsalya-saravanan.vercel.app) · [Email](mailto:kowsi143rc@gmail.com)
 
-My work focuses on turning AI models into reliable products: async APIs, clean service design, observability, containerized deployment, fallback strategies, prompt engineering, and practical automation for real users.
+## About me
 
-## What I Build
+I build AI applications and Python backend services. I have 2.5+ years of experience in education and financial technology, working on LLM agents, retrieval systems, computer vision and API integrations.
 
-- Backend systems with Python, FastAPI, Flask, Asyncio, REST APIs, and microservices
-- GenAI and NLP systems using LangChain, LangGraph, LLMs, RAG pipelines, vector databases, prompt engineering, function calling, guardrails, and fallbacks
-- MLOps and cloud workflows using Docker, Kubernetes, CI/CD, AWS, Apache Airflow, Redis, Kafka, logging, debugging, and local model deployment
-- Computer-vision solutions using InsightFace, YOLOv8, YOLOv10, OpenCV, MediaPipe, SyncNet, liveness checks, deepfake detection, and object detection
-- Data and ML workflows using Pandas, NumPy, Scikit-Learn, PyTorch, TensorFlow, and Neo4j graph databases
+I'm currently an AI Engineer at Karka Kasadara EduLabs. I enjoy breaking down a user problem, building the backend and testing how the system behaves when inputs or model outputs are unreliable. I'm also pursuing the Forward Deployed AI Product Management program at IITM Pravartak.
 
-## Experience Snapshot
+## Selected public projects
 
-**AI, ML and Backend Engineer - Data Spark AI Solution**
+| Project | What it demonstrates | Stack |
+| --- | --- | --- |
+| [Face Verification Playground](https://github.com/KowsalyaSaravanan/face-verification-playground) | A two-photo face comparison demo with single-face validation, embeddings and adjustable similarity thresholds. | Python, Streamlit, InsightFace, OpenCV, ONNX Runtime |
+| [Personal Portfolio](https://github.com/KowsalyaSaravanan/kowsalya-saravanan-portfolio) | My personal website, showing my technical background and selected work. | React, TypeScript, Vite |
 
-- Orchestrated distributed microservices and recommendation workflows using Airflow, Redis, and local LLMs.
-- Built backend logging, monitoring, and production workflows for EdTech platforms.
-- Developed graph-based recommendation systems with Neo4j and PySpark to identify concept-level skill gaps.
+## Areas of experience
 
-**Software Engineer - AI, ML and Backend - Anur Cloud Technology**
+- **Generative AI:** LLM integration, RAG, agent workflows, tool calling and evaluation. Python, LangChain, LangGraph, OpenAI Agents SDK and FAISS.
+- **Backend engineering:** APIs, database integration, asynchronous workflows and tests. FastAPI, Flask, PostgreSQL, Redis and Pytest.
+- **Computer vision:** Face verification, liveness and exam proctoring. OpenCV, InsightFace and MediaPipe.
+- **Deployment:** Docker, AWS, GitHub Actions, Airflow, logging and monitoring.
 
-- Architected async, testable REST APIs using FastAPI for backend inference services.
-- Shipped secure FinTech verification APIs for face comparison, liveness checking, lip-sync validation, and speech processing.
-- Supported containerized applications with Docker, AWS, centralized logging, and debugging practices.
+My GitHub showcases personal projects. Professional work may involve confidential systems, so I describe it at a high level rather than share employer code or client data.
 
-## Featured Work
+## Background
 
-- **NEET, JEE and UPSC Adaptive Platform:** Airflow and Redis based remediation pipeline with AI guardrails and fallback handling.
-- **IELTS and PTE Prep Platform:** LLM evaluation engines, prompt engineering, function calling, and live CV proctoring.
-- **CBSE School Automation System:** Smart-TV camera based attendance, presence monitoring, SOS safety alerts, and anomaly detection.
-- **Conversational Interview and ESL App:** Video-based mock interview bots, eye-contact evaluation, speech timing checks, and ESL speaking support.
-- **FinTech Biometric and Speech Suite:** Offline multilingual STT, face comparison, MiniFASNetV2 liveness checks, SyncNet deepfake detection, and FFmpeg video compression.
+- **AI Engineer** — Karka Kasadara EduLabs (current)
+- **Software Engineer (AI & ML)** — Anur Cloud Technology
+- **AI/ML Engineer** — Data Spark AI Solution
 
-## Tech Stack
+B.Sc. Computer Science, 2023  
+Forward Deployed AI Product Management, IITM Pravartak — in progress
 
-```text
-Languages       Python, SQL, Bash, TypeScript
-Backend         FastAPI, Flask, Asyncio, REST APIs, Microservices
-GenAI/NLP       LangChain, LangGraph, LLMs, RAG, Vector DBs, Prompt Engineering
-MLOps/Cloud     Docker, Kubernetes, AWS, Airflow, Redis, Kafka, CI/CD
-Vision          InsightFace, YOLOv8, YOLOv10, OpenCV, MediaPipe, SyncNet
-ML/Data         Pandas, NumPy, Scikit-Learn, PyTorch, TensorFlow, Neo4j
-Frontend        React, TypeScript, Vite, Tailwind CSS
-```
-
-## Portfolio
-
-My live portfolio includes selected work, skills, experience, and resume download:
-
-**Live Demo:** [kowsalya-saravanan.vercel.app](https://kowsalya-saravanan.vercel.app)
-
-**Portfolio Repository:** [kowsalya-saravanan-portfolio](https://github.com/KowsalyaSaravanan/kowsalya-saravanan-portfolio)
-
-## Contact
-
-- Email: [kowsi143rc@gmail.com](mailto:kowsi143rc@gmail.com)
-- LinkedIn: [linkedin.com/in/kowsalya-saravanan-709a45258](https://www.linkedin.com/in/kowsalya-saravanan-709a45258)
-- Location: Chennai, India - open to relocation and remote opportunities
+I'm interested in roles where I can build AI features, design backend services and measure how well they solve real user problems.
